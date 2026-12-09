@@ -10,6 +10,18 @@ NVD ve CISA'dan kendisi alır. Bu dosya yalnız internetten makinece okunamayan 
 
 **Bu depoya müşteri verisi asla girmez** (depo herkese açıktır): yalnız ürün, sürüm, açıklama ve kaynak bağlantısı.
 
+## İmza
+
+`surumler.yaml` yanındaki `surumler.yaml.sig` dosyası listenin Ed25519 imzasıdır. Uygulama imzası olmayan, imzası
+tutmayan ya da elindekinden eski tarihli (`guncelleme`) bir listeyi **kullanmaz**. Listeyi her değiştirdiğinizde
+yayımlamadan önce yeniden imzalayın (InfraTrust reposunda, yalnız satıcının bilgisayarında):
+
+```
+uv run python araclar/lisans.py liste-imzala surumler.yaml
+```
+
+Değişiklikte `guncelleme` tarihini de ilerletin. Satır sonu farkları (CRLF/LF) imzayı etkilemez.
+
 ## Şema
 
 Uygulamadaki yerleşik `surumler.yaml` ile aynıdır; uygulamanın tanımadığı alanlar yok sayılır. Geçersiz kayıt
