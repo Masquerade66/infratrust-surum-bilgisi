@@ -1,0 +1,171 @@
+# InfraTrust sürüm listesi (herkese açık). Şema: README.md. Müşteri verisi içermez.
+guncelleme: 2026-11-24
+kritik_hatalar: []
+urunler:
+  esxi:
+    - dal: "6.7"
+      eol: 2022-10-15
+      son_build: 20497097
+      kaynak: https://lifecycle.vmware.com/
+      aciklar:
+        - {id: "VMSA-2025-0004 (CVE-2025-22224)", duzeltilen_build: 99999999}
+    - dal: "7.0"
+      eol: 2025-10-02
+      son_build: 24585291
+      kaynak: https://knowledge.broadcom.com/external/article?legacyId=74312
+      aciklar:
+        - {id: "VMSA-2025-0004 (CVE-2025-22224/22225/22226)", duzeltilen_build: 24585291}
+        - {id: "VMSA-2024-0011 (CVE-2024-22273)", duzeltilen_build: 23794027}
+    - dal: "8.0"
+      eol: 2027-10-11
+      son_build: 24585383
+      kaynak: https://knowledge.broadcom.com/external/article?legacyId=74312
+      aciklar:
+        - {id: "VMSA-2025-0004 (CVE-2025-22224/22225/22226)", duzeltilen_build: 24585383}
+  vcenter:
+    - dal: "6.7"
+      eol: 2022-10-15
+      son_build: 20540798
+      kaynak: https://lifecycle.vmware.com/
+      aciklar:
+        - {id: "VMSA-2024-0019 (CVE-2024-38812)", duzeltilen_build: 99999999}
+    - dal: "7.0"
+      eol: 2025-10-02
+      son_build: 24322018
+      kaynak: https://knowledge.broadcom.com/external/article?legacyId=2143838
+      aciklar:
+        - {id: "VMSA-2024-0019 (CVE-2024-38812/38813)", duzeltilen_build: 24322018}
+        - {id: "VMSA-2024-0012 (CVE-2024-37079/37080)", duzeltilen_build: 24026615}
+    - dal: "8.0"
+      eol: 2027-10-11
+      son_build: 24322831
+      kaynak: https://knowledge.broadcom.com/external/article?legacyId=2143838
+      aciklar:
+        - {id: "VMSA-2024-0019 (CVE-2024-38812/38813)", duzeltilen_build: 24322831}
+  ilo4:
+    - dal: ""
+      eol: null
+      son_surum: "2.82"
+      kaynak: https://support.hpe.com/
+      aciklar:
+        - {id: "CVE-2017-12542 (kimlik doğrulama atlatma)", duzeltilen_surum: "2.53"}
+  ilo5:
+    - dal: ""
+      eol: null
+      destekte: true
+      son_surum: "3.08"
+      kaynak: https://support.hpe.com/
+      aciklar:
+        - {id: "CVE-2023-30909 (kimlik doğrulama atlatma)", duzeltilen_surum: "2.81"}
+  ilo6:
+    - dal: ""
+      eol: null
+      destekte: true
+      son_surum: "1.62"
+      kaynak: https://support.hpe.com/
+      aciklar: []
+  ilo7:
+    - dal: ""
+      eol: null
+      destekte: true
+      kaynak: https://support.hpe.com/
+      aciklar: []
+  idrac8:
+    - dal: ""
+      eol: null
+      son_surum: "2.86.86.86"
+      kaynak: https://www.dell.com/support/
+      aciklar:
+        - {id: "CVE-2018-1207 (uzaktan kod çalıştırma)", duzeltilen_surum: "2.52.52.52"}
+  idrac9:
+    - dal: ""
+      eol: null
+      son_surum: "7.00.00.183"
+      kaynak: https://www.dell.com/support/
+      aciklar:
+        - {id: "CVE-2018-1207 (uzaktan kod çalıştırma)", duzeltilen_surum: "3.21.21.21"}
+  storwize:
+    - {dal: "8.4.0", eol: 2024-12-31, son_surum: "8.4.0.19", kaynak: "https://www.ibm.com/support/pages/support-information-flashsystem-5000-family", aciklar: []}
+    - {dal: "8.4.1", eol: null, son_surum: "8.5.0.17", aciklar: []}
+    - {dal: "8.4.2", eol: null, son_surum: "8.5.0.17", aciklar: []}
+    - {dal: "8.5.0", eol: 2026-12-31, son_surum: "8.5.0.17", aciklar: []}
+    - {dal: "8.5.1", eol: null, son_surum: "8.6.0.10", aciklar: []}
+    - {dal: "8.5.2", eol: null, son_surum: "8.6.0.10", aciklar: []}
+    - {dal: "8.5.3", eol: null, son_surum: "8.6.0.10", aciklar: []}
+    - {dal: "8.5.4", eol: null, son_surum: "8.6.0.10", aciklar: []}
+    - {dal: "8.6.0", eol: 2026-12-31, son_surum: "8.6.0.10", aciklar: []}
+    - {dal: "8.6.1", eol: null, son_surum: "8.7.0.13", aciklar: []}
+    - {dal: "8.6.2", eol: null, son_surum: "8.7.0.13", aciklar: []}
+    - {dal: "8.6.3", eol: null, son_surum: "8.7.0.13", aciklar: []}
+    - {dal: "8.7.0", eol: null, destekte: true, son_surum: "8.7.0.13", aciklar: []}
+    - {dal: "8.7.1", eol: null, son_surum: "9.1.0.7", aciklar: []}
+    - {dal: "8.7.2", eol: null, son_surum: "9.1.0.7", aciklar: []}
+    - {dal: "8.7.3", eol: null, son_surum: "9.1.0.7", aciklar: []}
+    - {dal: "9.1.0", eol: null, destekte: true, son_surum: "9.1.0.7", aciklar: []}
+  msa:
+    - dal: "IN"
+      eol: null
+      son_surum: "IN110R004"
+      kaynak: https://support.hpe.com/
+      aciklar: []
+  veeam:
+    - dal: "11."
+      eol: 2024-02-28
+      kaynak: https://www.veeam.com/product-lifecycle.html
+      aciklar:
+        - {id: "CVE-2024-40711 (kimlik doğrulamasız uzaktan kod çalıştırma)", duzeltilen_surum: "99",
+           kaynak: "https://www.veeam.com/kb4649"}
+    - dal: "12."
+      eol: 2027-02-28  # Veeam yaşam döngüsü: v12 desteği Şubat 2027'de biter
+      kaynak: https://www.veeam.com/product-lifecycle.html
+      aciklar:
+        - {id: "CVE-2023-27532 (kimlik bilgisi sızıntısı)", duzeltilen_surum: "12.0.0.1420", kaynak: "https://www.veeam.com/kb4424"}
+        - {id: "CVE-2024-29849 / CVE-2024-29850 / CVE-2024-29851 / CVE-2024-29852 (Enterprise Manager)",
+           duzeltilen_surum: "12.1.2.172", kaynak: "https://www.veeam.com/kb4581"}
+        - {id: "CVE-2024-40711 (kimlik doğrulamasız uzaktan kod çalıştırma) / CVE-2024-39718 / CVE-2024-40710 / CVE-2024-40712 / CVE-2024-40713 / CVE-2024-40714",
+           duzeltilen_surum: "12.2.0.334", kaynak: "https://www.veeam.com/kb4649"}
+        - {id: "CVE-2024-40717 / CVE-2024-42451 / CVE-2024-42452 / CVE-2024-42453 / CVE-2024-42455 / CVE-2024-42456 / CVE-2024-42457 / CVE-2024-45204",
+           duzeltilen_surum: "12.3.0.310", kaynak: "https://www.veeam.com/kb4693"}
+        - {id: "CVE-2025-23120 (domain kullanıcısıyla uzaktan kod çalıştırma)", duzeltilen_surum: "12.3.1.1139",
+           kaynak: "https://www.veeam.com/kb4724"}
+        - {id: "CVE-2025-24286", duzeltilen_surum: "12.3.2.3617", kaynak: "https://www.veeam.com/kb4724"}
+        - {id: "CVE-2025-23121 (domain kullanıcısıyla uzaktan kod çalıştırma)", duzeltilen_surum: "12.3.2.3617",
+           kaynak: "https://www.veeam.com/kb4743"}
+        - {id: "CVE-2025-48983 / CVE-2025-48984 (uzaktan kod çalıştırma)", duzeltilen_surum: "12.3.2.4165",
+           kaynak: "https://www.veeam.com/kb4771"}
+        - {id: "CVE-2026-21666 / CVE-2026-21667 / CVE-2026-21668 / CVE-2026-21672 / CVE-2026-21708",
+           duzeltilen_surum: "12.3.2.4465", kaynak: "https://www.veeam.com/kb4830"}
+        - {id: "CVE-2026-44963 (domain kullanıcısıyla uzaktan kod çalıştırma, kritik)", duzeltilen_surum: "12.3.2.4854",
+           kaynak: "https://www.veeam.com/kb4869"}
+        - {id: "CVE-2026-58069", duzeltilen_surum: "12.3.2.4934", kaynak: "https://www.veeam.com/kb4902"}
+        - {id: "CVE-2025-64393 (Mount Service üzerinden uzaktan kod çalıştırma, kritik) / CVE-2025-64392 / CVE-2026-93026",
+           duzeltilen_surum: "12.3.2.4934", kaynak: "https://www.veeam.com/kb4934"}
+    - dal: "13.0."
+      eol: null
+      destekte: true  # güncel ana sürüm; bitiş tarihi açıklanmadı (product-lifecycle, 2026-11-26)
+      kaynak: https://www.veeam.com/product-lifecycle.html
+      aciklar:
+        - {id: "CVE-2025-55125 / CVE-2025-59468 / CVE-2025-59469 / CVE-2025-59470", duzeltilen_surum: "13.0.1.1071",
+           kaynak: "https://www.veeam.com/kb4792"}
+        - {id: "CVE-2026-21669 / CVE-2026-21670 / CVE-2026-21671 / CVE-2026-21672 / CVE-2026-21708",
+           duzeltilen_surum: "13.0.1.2067", kaynak: "https://www.veeam.com/kb4831"}
+        - {id: "CVE-2026-32997", duzeltilen_surum: "13.0.2.29", kaynak: "https://www.veeam.com/kb4852"}
+        - {id: "CVE-2026-58069 / CVE-2026-58070", duzeltilen_surum: "13.0.3.63", kaynak: "https://www.veeam.com/kb4902"}
+        - {id: "CVE-2026-108142 (CDP Coordinator yetki atlatma, kritik) / CVE-2026-108140 / CVE-2026-108141",
+           duzeltilen_surum: "13.0.3.63", kaynak: "https://www.veeam.com/kb4948"}
+    - dal: "13.1."
+      eol: null
+      destekte: true
+      kaynak: https://www.veeam.com/product-lifecycle.html
+      aciklar:
+        - {id: "CVE-2026-58069 / CVE-2026-58070", duzeltilen_surum: "13.1.0.411", kaynak: "https://www.veeam.com/kb4902"}
+        - {id: "CVE-2026-108142 (CDP Coordinator yetki atlatma, kritik) / CVE-2026-108140 / CVE-2026-108141",
+           duzeltilen_surum: "13.1.2.57", kaynak: "https://www.veeam.com/kb4948"}
+  windows_server:
+    - {dal: "6.1", eol: 2020-01-14, kaynak: https://learn.microsoft.com/lifecycle/, aciklar: []}
+    - {dal: "6.2", eol: 2023-10-10, kaynak: https://learn.microsoft.com/lifecycle/, aciklar: []}
+    - {dal: "6.3", eol: 2023-10-10, kaynak: https://learn.microsoft.com/lifecycle/, aciklar: []}
+    - {dal: "10.0.14393", eol: 2027-01-12, kaynak: https://learn.microsoft.com/lifecycle/, aciklar: []}
+    - {dal: "10.0.17763", eol: 2029-01-09, kaynak: https://learn.microsoft.com/lifecycle/, aciklar: []}
+    - {dal: "10.0.20348", eol: 2031-10-14, kaynak: https://learn.microsoft.com/lifecycle/, aciklar: []}
+    - {dal: "10.0.26100", eol: null, destekte: true, kaynak: https://learn.microsoft.com/lifecycle/, aciklar: []}
